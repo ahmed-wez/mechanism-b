@@ -1,0 +1,17 @@
+{
+  "beneficiary": {
+    "owner": "773/1024",
+    "fidelity": "1",
+    "size": 3
+  },
+  "private": {
+    "owner": "207/256",
+    "fidelity": "969/1024",
+    "size": 3
+  },
+  "alternating": {
+    "1": 0.0,
+    "2": 1.0,
+    "3": 0.0
+  }
+}

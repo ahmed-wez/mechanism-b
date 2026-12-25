@@ -1,0 +1,26 @@
+{
+  "cases": 1152,
+  "commission": {
+    "queries": 3584,
+    "moves": 12288
+  },
+  "totals": {
+    "current_cost2": 3264,
+    "current_penalized2": 4224,
+    "origin_cost2": 4608,
+    "origin_penalized2": 5760,
+    "restore_cost2": 7992,
+    "restore_penalized2": 10728,
+    "merge_selected": 480,
+    "current_strictly_cheaper_than_origin": 480,
+    "origin_strictly_cheaper_than_restore": 768
+  },
+  "mean": {
+    "current_cost2": "17/12",
+    "current_penalized2": "11/6",
+    "origin_cost2": "2",
+    "origin_penalized2": "5/2",
+    "restore_cost2": "111/32",
+    "restore_penalized2": "149/32"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "science_classes": 28,
+  "campaign": {
+    "1": {
+      "available": 6,
+      "perfect_jobs": 6
+    },
+    "-1": {
+      "available": 48,
+      "perfect_jobs": 28
+    }
+  },
+  "ordinary_balance": [
+    "19/100",
+    "-3/50"
+  ],
+  "tested_updates": 4800,
+  "maximum_stress_error": 8.526512829121202e-13
+}

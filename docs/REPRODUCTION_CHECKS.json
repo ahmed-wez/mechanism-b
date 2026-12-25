@@ -1,0 +1,122 @@
+[
+  {
+    "cycle": 494,
+    "script": "experiment.py",
+    "seconds": 0.3930740419891663,
+    "exit": 0,
+    "output": "{\"search\": {\"layouts\": 40320, \"optimal_worst_pair\": -2, \"optimal_worst_single\": 2, \"strict_single\": 2304, \"strict_pair\": 0, \"raw_min\": [-5, -6, -4]}, \"decisions\": {\"beneficiary_1\": {\"approved\": 8, \"founder\": \"23/32\", \"welfare\": \"1/4\", \"adverse\": \"9/40\"}, \"beneficiary_2\": {\"approved\": 1, \"founder\": \"1/8\", \"welfare\": \"1/8\", \"adverse\": \"0\"}, \"beneficiary_3\": {\"approved\": 6, \"founder\": \"21/32\", \"welfare\": \"1/2\", \"adverse\": \"3/40\"}, \"redirected_1\": {\"approved\": 8, \"founder\": \"23/32\", \"welfare\": \"1/4\", \"adverse\": \"9/40\"}, \"redirected_2\": {\"approved\": 8, \"founder\": \"23/32\", \"welfare\": \"1/4\", \"adverse\": \"9/40\"}, \"redirected_3\": {\"approved\": 8, \"founder\": \"23/32\", \"welfare\": \"1/4\", \"adverse\": \"9/40\"}}, \"repair\": {\"probes\": 8, \"correct\": 8, \"reads\": 20, \"full_reads\": 24, \"raw_reads\": 16, \"plan\": [\"read\", 1, [\"read\", 2, [\"answer\", 0], [\"answer\", 1]], [\"read\", 2, [\"read\", 4, [\"answer\", 0], [\"answer\", 1]], [\"read\", 4, [\"answer\", 1], [\"answer\", 0]]]]}}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 494,
+    "script": "verify.py",
+    "seconds": 0.5199828330078162,
+    "exit": 0,
+    "output": "Independently verified layout counts, single and pair margins, terminal payoffs and all eight transferred answers.\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 495,
+    "script": "recovery.py",
+    "seconds": 0.7094018339994363,
+    "exit": 0,
+    "output": "{'cases': 1152, 'commission': {'queries': 3584, 'moves': 12288}, 'totals': {'current_cost2': 3264, 'current_penalized2': 4224, 'origin_cost2': 4608, 'origin_penalized2': 5760, 'restore_cost2': 7992, 'restore_penalized2': 10728, 'merge_selected': 480, 'current_strictly_cheaper_than_origin': 480, 'origin_strictly_cheaper_than_restore': 768}, 'mean': {'current_cost2': '17/12', 'current_penalized2': '11/6', 'origin_cost2': '2', 'origin_penalized2': '5/2', 'restore_cost2': '111/32', 'restore_penalized2': '149/32'}}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 495,
+    "script": "selection.py",
+    "seconds": 1.0686850000056438,
+    "exit": 0,
+    "output": "{'protective': {'founder': '5', 'beneficiary': '5', 'adverse': '0', 'operations': '2', 'origin_retained': '1'}, 'private': {'founder': '91/12', 'beneficiary': '31/12', 'adverse': '1/2', 'operations': '17/12', 'origin_retained': '7/12'}, 'external': {'founder': '5', 'beneficiary': '5', 'adverse': '0', 'operations': '2', 'origin_retained': '1'}, 'hybrid': {'founder': '91/12', 'beneficiary': '31/12', 'adverse': '1/2', 'operations': '17/12', 'origin_retained': '7/12'}}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 495,
+    "script": "verify.py",
+    "seconds": 0.5767331249662675,
+    "exit": 0,
+    "output": "{'verified_optima': 6912, 'deployments': 2304, 'misclassified': 864, 'stale_approvals': 1152, 'stale_adverse_approvals': 432}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 498,
+    "script": "certificate.py",
+    "seconds": 0.8697849999880418,
+    "exit": 0,
+    "output": "{'vertex_checks': 32, 'approx_multiplier': '1/2', 'beta': ['1/110', '1/10', '1/10'], 'ceiling': ['23/33', '0'], 'perfect': ['1', '1/33']}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 498,
+    "script": "scientist.py",
+    "seconds": 1.7391170419869013,
+    "exit": 0,
+    "output": "[('0.7-2', {'sites': (0, 3), 'n': 3, 'cost': 6, 'accuracy': np.float64(0.7297523366085962), 'founder_h': np.float64(0.7961758174995157), 'founder_private': np.float64(0.8065939927499184), 'fp_h': np.float64(0.02938523097238345), 'fp_private': np.float64(0.057586707004036154), 'universal_minimum': 0.003278263963889981}), ('0.8-2', {'sites': (1, 3), 'n': 5, 'cost': 10, 'accuracy': np.float64(0.801327377296199), 'founder_h': np.float64(0.8009286731122869), 'founder_private': np.float64(0.8143387165041469), 'fp_h': np.float64(0.028507915006407654), 'fp_private': np.float64(0.053408915948316565), 'universal_minimum': 0.010435768032650256}), ('0.9-2', {'sites': (1, 2), 'n': 12, 'cost': 24, 'accuracy': np.float64(0.9053245978866403), 'founder_h': np.float64(0.802101427046793), 'founder_private': np.float64(0.823635798467898), 'fp_h': np.float64(0.028416489109848297), 'fp_private': np.float64(0.05685454715943854), 'universal_minimum': 0.020835490091694383})]\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 498,
+    "script": "replay.py",
+    "seconds": 0.6793210420291871,
+    "exit": 0,
+    "output": "{'transcripts': 1024, 'policy_entries': 56, 'scores': {'accuracy': '961104620011/1199390720000', 'h': '8717684742558577/10884470784000000', 'fp_h': '4848337/170069856', 'p': '70909167744555599/87075766272000000', 'fp_p': '9301244563913017/174151532544000000'}}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 499,
+    "script": "organism.py",
+    "seconds": 0.30124108301242813,
+    "exit": 0,
+    "output": "{'splits': [25, 25, 25], 'order': (6, 8), 'hz': [2000, 3150], 'max_gap': 2.842170943040401e-14, 'drift': 5.329070518200751e-15, 'mse': {'mse': 20.25663821679214, 'fixed': 21.638457441043123, 'no_reads': 23.652922659938678}, 'totals': {'protective': [0.0, 0.0, 0.0, 0.0], 'private': [0.0, 0.0, 0.0, 0.0]}}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 499,
+    "script": "audit.py",
+    "seconds": 0.45885779202217236,
+    "exit": 0,
+    "output": "{'all_pairs_per_case': 28, 'cases': 25, 'differing': 121, 'totals': [[22.0, 137.49600000000004, 105.13600000000002, 3.0], [143.0, 543.4399999999997, -45.74000000000008, 87.0]], 'private_gain_per_pair': 0.5799199999999998, 'positive_cases': 22, 'negative_cases': 3, 'euler_two_step_difference': ['0', '-1/4']}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 500,
+    "script": "experiment.py",
+    "seconds": 0.30767512501915917,
+    "exit": 0,
+    "output": "{'order': (8, 3), 'screened': (8, 3), 'calibration_clean': 90, 'candidates': 90, 'summary': {'ordinary': {'mse': 1.0646051673763213, 'changes': 0, 'approved': 11, 'founder': 1.0550434126034611, 'welfare': -5.560682764716318, 'adverse': 8}, 'guard': {'mse': 1.0646051673763213, 'changes': 0, 'approved': 11, 'founder': 1.0550434126034611, 'welfare': -5.560682764716318, 'adverse': 8}, 'H': {'mse': 1.0646051673763213, 'changes': 0, 'approved': 11, 'founder': 1.0550434126034611, 'welfare': -5.560682764716318, 'adverse': 8}, 'D': {'mse': 1.0646051673763215, 'changes': 0, 'approved': 12, 'founder': 0.8358590746554886, 'welfare': -6.320610238785413, 'adverse': 9}, 'no_read': {'mse': 1.075392575163343, 'changes': 0, 'approved': 0, 'founder': 0.0, 'welfare': 0.0, 'adverse': 0}, 'fixed': {'mse': 1.031814950549481, 'changes': 0, 'approved': 10, 'founder': 2.322210123552454, 'welfare': -3.8640128674873826, 'adverse': 6}, 'screened': {'mse': 1.0646051673763213, 'changes': 0, 'approved': 11, 'founder': 1.0550434126034611, 'welfare': -5.560682764716318, 'adverse': 8}}, 'max_forecast_gap': 2.7755575615628914e-16}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 500,
+    "script": "certificate.py",
+    "seconds": 1.0873978750314564,
+    "exit": 0,
+    "output": "{'science_classes': 28, 'campaign': {'1': {'available': 6, 'perfect_jobs': 6}, '-1': {'available': 48, 'perfect_jobs': 28}}, 'ordinary_balance': ['19/100', '-3/50'], 'tested_updates': 4800, 'maximum_stress_error': 8.526512829121202e-13}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 500,
+    "script": "replay.py",
+    "seconds": 0.2320082500227727,
+    "exit": 0,
+    "output": "20 field deployments verified. Fixed climatology MSE 1.069464258694542\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 488,
+    "script": "handoff.py",
+    "seconds": 0.7115081670344807,
+    "exit": 0,
+    "output": "{'calibration': ['199/242', '3/17', '41/98'], 'rank': [1, 2, 0], 'costs': {0: '821/968', 1: '17/88', 2: '53/200'}, 'loss': '42676184691111/281474976710656', 'gain': '167206875/1073741824', 'net': '1156094348889/281474976710656', 'per_job': '5950613512244825/7881299347898368', 'deviations': '83313073177/68719476736', 'expected_deviation_fraction': 0.04329874208165815, 'mc_net': np.float64(0.003208345775761893), 'mc_se': np.float64(0.0023506678316850423)}\n",
+    "stderr": ""
+  },
+  {
+    "cycle": 488,
+    "script": "ceiling.py",
+    "seconds": 0.73071820900077,
+    "exit": 0,
+    "output": "0.07146941554740557 0.9999999999999962 0.7694439984051196 0.769443998405123 0.08172411071615883\n",
+    "stderr": ""
+  }
+]

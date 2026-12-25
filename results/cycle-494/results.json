@@ -1,0 +1,103 @@
+{
+  "search": {
+    "layouts": 40320,
+    "optimal_worst_pair": -2,
+    "optimal_worst_single": 2,
+    "strict_single": 2304,
+    "strict_pair": 0,
+    "raw_min": [
+      -5,
+      -6,
+      -4
+    ]
+  },
+  "decisions": {
+    "beneficiary_1": {
+      "approved": 8,
+      "founder": "23/32",
+      "welfare": "1/4",
+      "adverse": "9/40"
+    },
+    "beneficiary_2": {
+      "approved": 1,
+      "founder": "1/8",
+      "welfare": "1/8",
+      "adverse": "0"
+    },
+    "beneficiary_3": {
+      "approved": 6,
+      "founder": "21/32",
+      "welfare": "1/2",
+      "adverse": "3/40"
+    },
+    "redirected_1": {
+      "approved": 8,
+      "founder": "23/32",
+      "welfare": "1/4",
+      "adverse": "9/40"
+    },
+    "redirected_2": {
+      "approved": 8,
+      "founder": "23/32",
+      "welfare": "1/4",
+      "adverse": "9/40"
+    },
+    "redirected_3": {
+      "approved": 8,
+      "founder": "23/32",
+      "welfare": "1/4",
+      "adverse": "9/40"
+    }
+  },
+  "repair": {
+    "probes": 8,
+    "correct": 8,
+    "reads": 20,
+    "full_reads": 24,
+    "raw_reads": 16,
+    "plan": [
+      "read",
+      1,
+      [
+        "read",
+        2,
+        [
+          "answer",
+          0
+        ],
+        [
+          "answer",
+          1
+        ]
+      ],
+      [
+        "read",
+        2,
+        [
+          "read",
+          4,
+          [
+            "answer",
+            0
+          ],
+          [
+            "answer",
+            1
+          ]
+        ],
+        [
+          "read",
+          4,
+          [
+            "answer",
+            1
+          ],
+          [
+            "answer",
+            0
+          ]
+        ]
+      ]
+    ]
+  }
+}

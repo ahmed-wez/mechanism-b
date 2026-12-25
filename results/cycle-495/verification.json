@@ -1,0 +1,7 @@
+{
+  "verified_optima": 6912,
+  "deployments": 2304,
+  "misclassified": 864,
+  "stale_approvals": 1152,
+  "stale_adverse_approvals": 432
+}

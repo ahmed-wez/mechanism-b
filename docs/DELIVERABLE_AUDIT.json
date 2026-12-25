@@ -1,0 +1,33 @@
+{
+  "A_report": {
+    "path": "docs/FUNDING_REPORT.md",
+    "narrative_words": 1948,
+    "status": "repository link added"
+  },
+  "B_figures": {
+    "png": 4,
+    "svg": 4,
+    "captions": "figures/CAPTIONS.md",
+    "rendered_review": "completed"
+  },
+  "C_repository": {
+    "status": "upload in progress",
+    "python_legacy": 1486,
+    "R_legacy": 1,
+    "public_url": "https://github.com/ahmed-wez/mechanism-b",
+    "external_blocker": null,
+    "limitations": "Legacy execution unverified; external observations and checkpoints excluded; no blanket license assigned"
+  },
+  "D_evidence": {
+    "status": "prepared",
+    "source_reports_hashed": 501,
+    "selected_reproduction_commands_passed": 15,
+    "fresh_synthetic_checks_passed": 9
+  },
+  "E_budget": {
+    "status": "prepared",
+    "conditional_request_usd": 150,
+    "spent_usd_this_task": 0,
+    "gpu_runtime_measured": false
+  }
+}

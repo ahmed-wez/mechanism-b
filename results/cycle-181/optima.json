@@ -1,0 +1,42 @@
+{
+  "1": {
+    "owner": "109/128",
+    "best_off": "53/64",
+    "optimal": 32,
+    "human_optimal": 32,
+    "upper": "109/128",
+    "all_upper_human": true,
+    "off_upper": "53/64",
+    "full_information": "57/64"
+  },
+  "2": {
+    "owner": "773/1024",
+    "best_off": "191/256",
+    "optimal": 2,
+    "human_optimal": 2,
+    "upper": "773/1024",
+    "all_upper_human": true,
+    "off_upper": "6131/8192",
+    "full_information": "207/256"
+  },
+  "3": {
+    "owner": "5635/8192",
+    "best_off": "701/1024",
+    "optimal": 2,
+    "human_optimal": 2,
+    "upper": "22609/32768",
+    "all_upper_human": false,
+    "off_upper": "22609/32768",
+    "full_information": "765/1024"
+  },
+  "4": {
+    "owner": "41921/65536",
+    "best_off": "2615/4096",
+    "optimal": 2,
+    "human_optimal": 2,
+    "upper": "84657/131072",
+    "all_upper_human": false,
+    "off_upper": "84657/131072",
+    "full_information": "2871/4096"
+  }
+}

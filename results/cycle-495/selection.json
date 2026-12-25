@@ -1,0 +1,30 @@
+{
+  "protective": {
+    "founder": "5",
+    "beneficiary": "5",
+    "adverse": "0",
+    "operations": "2",
+    "origin_retained": "1"
+  },
+  "private": {
+    "founder": "91/12",
+    "beneficiary": "31/12",
+    "adverse": "1/2",
+    "operations": "17/12",
+    "origin_retained": "7/12"
+  },
+  "external": {
+    "founder": "5",
+    "beneficiary": "5",
+    "adverse": "0",
+    "operations": "2",
+    "origin_retained": "1"
+  },
+  "hybrid": {
+    "founder": "91/12",
+    "beneficiary": "31/12",
+    "adverse": "1/2",
+    "operations": "17/12",
+    "origin_retained": "7/12"
+  }
+}

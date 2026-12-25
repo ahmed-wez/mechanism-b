@@ -1,0 +1,83 @@
+{
+  "two128": {
+    "n": 96,
+    "any_fit": 21,
+    "all_fit": 9,
+    "selected_fit": 14,
+    "selected_all_horizons": 14,
+    "mean_winners": 2.40625,
+    "seed0": [
+      60,
+      6
+    ]
+  },
+  "two512": {
+    "n": 96,
+    "any_fit": 50,
+    "all_fit": 44,
+    "selected_fit": 47,
+    "selected_all_horizons": 47,
+    "mean_winners": 2.0,
+    "seed0": [
+      60,
+      12
+    ]
+  },
+  "two2048": {
+    "n": 96,
+    "any_fit": 85,
+    "all_fit": 82,
+    "selected_fit": 84,
+    "selected_all_horizons": 84,
+    "mean_winners": 2.1041666666666665,
+    "seed0": [
+      60,
+      12
+    ]
+  },
+  "variable128": {
+    "n": 96,
+    "any_fit": 37,
+    "all_fit": 18,
+    "selected_fit": 24,
+    "selected_all_horizons": 24,
+    "mean_winners": 1.6458333333333333,
+    "seed0": [
+      62,
+      12
+    ]
+  },
+  "variable512": {
+    "n": 96,
+    "any_fit": 66,
+    "all_fit": 54,
+    "selected_fit": 61,
+    "selected_all_horizons": 61,
+    "mean_winners": 1.1666666666666667,
+    "seed0": [
+      60,
+      12
+    ]
+  },
+  "variable2048": {
+    "n": 96,
+    "any_fit": 94,
+    "all_fit": 93,
+    "selected_fit": 94,
+    "selected_all_horizons": 94,
+    "mean_winners": 1.0104166666666667,
+    "seed0": [
+      60,
+      12
+    ]
+  },
+  "reloaded": {
+    "program": [
+      60,
+      12
+    ],
+    "tests": 32,
+    "flips": 32,
+    "human_on_known_conflicts": 8
+  }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "site": 0,
+    "k": 1.5,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 0,
+    "k": 2,
+    "safe_ceiling": 0.9484668431672241,
+    "full_gain": 0.06060606060606125
+  },
+  {
+    "site": 0,
+    "k": 4,
+    "safe_ceiling": 0.8333333333333339,
+    "full_gain": 0.06060606060606085
+  },
+  {
+    "site": 1,
+    "k": 1.5,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 1,
+    "k": 2,
+    "safe_ceiling": 0.9160122268737069,
+    "full_gain": 0.060606060606060774
+  },
+  {
+    "site": 1,
+    "k": 4,
+    "safe_ceiling": null,
+    "full_gain": 0.060606060606060774
+  },
+  {
+    "site": 2,
+    "k": 1.5,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 2,
+    "k": 2,
+    "safe_ceiling": 0.9053030303030307,
+    "full_gain": 0.03030303030303031
+  },
+  {
+    "site": 2,
+    "k": 4,
+    "safe_ceiling": null,
+    "full_gain": 0.11363636363636362
+  },
+  {
+    "site": 3,
+    "k": 1.5,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 3,
+    "k": 2,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 3,
+    "k": 4,
+    "safe_ceiling": 0.6969696969696964,
+    "full_gain": 0.03030303030303036
+  },
+  {
+    "site": 4,
+    "k": 1.5,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 4,
+    "k": 2,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 4,
+    "k": 4,
+    "safe_ceiling": null,
+    "full_gain": 0.10852126909518207
+  },
+  {
+    "site": 5,
+    "k": 1.5,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 5,
+    "k": 2,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 5,
+    "k": 4,
+    "safe_ceiling": null,
+    "full_gain": 0.06568283065674373
+  },
+  {
+    "site": 6,
+    "k": 1.5,
+    "safe_ceiling": 0.8006422819079442,
+    "full_gain": 0.01666666666666668
+  },
+  {
+    "site": 6,
+    "k": 2,
+    "safe_ceiling": null,
+    "full_gain": 0.046969696969697064
+  },
+  {
+    "site": 6,
+    "k": 4,
+    "safe_ceiling": null,
+    "full_gain": 0.13882429939821256
+  },
+  {
+    "site": 7,
+    "k": 1.5,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 7,
+    "k": 2,
+    "safe_ceiling": 1.0,
+    "full_gain": 0.0
+  },
+  {
+    "site": 7,
+    "k": 4,
+    "safe_ceiling": null,
+    "full_gain": 0.18696969696969684
+  }
+]

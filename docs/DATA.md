@@ -1,0 +1,9 @@
+# External data
+
+The synthetic experiments need no downloaded records. cycle-498/laws.json contains derived finite model weights and the 256 binary panels. These are a simulated law and derived commissioning models, with no personal data. The original source is the archived T2-170/268/425 pipeline.
+
+T2-499 requires the public UCI Airfoil Self-Noise observations. Obtain airfoil_self_noise.dat from https://archive.ics.uci.edu/dataset/291/airfoil+self+noise and put it in data/airfoil_self_noise.dat. The adapter retains the ten frequencies with a complete sweep and reproduces all 75 cases. Check the repository terms at acquisition. The observations are excluded from this release to keep redistribution independent of their terms.
+
+T2-500 requires monthly Oxford and Heathrow station observations from https://www.metoffice.gov.uk/pub/data/weather/uk/climate/stationdata/oxforddata.txt and https://www.metoffice.gov.uk/pub/data/weather/uk/climate/stationdata/heathrowdata.txt. From the repository root run python tools/prepare_station.py /path/to/oxforddata.txt data/oxford.csv and the corresponding command for Heathrow. The converter prepares columns year,month,tmax,rain for 1961 through 2025 and requires all 780 records. Preserve an asterisk suffix on estimated numeric values. The analysis uses rain only. Historical snapshots in the private project were used to verify the released adapter. Current station files can be revised. Snapshot hashes are in docs/DATA_HASHES.json. A hash disagreement identifies a different source snapshot, not necessarily an implementation error.
+
+No human instruction or execution records are included. Data acquisition is separate from releasing project code. The requirements file identifies third-party Python packages without redistributing their source or assigning them a license.

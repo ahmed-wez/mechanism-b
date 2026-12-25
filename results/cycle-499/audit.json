@@ -1,0 +1,26 @@
+{
+  "all_pairs_per_case": 28,
+  "cases": 25,
+  "differing": 121,
+  "totals": [
+    [
+      22.0,
+      137.49600000000004,
+      105.13600000000002,
+      3.0
+    ],
+    [
+      143.0,
+      543.4399999999997,
+      -45.74000000000008,
+      87.0
+    ]
+  ],
+  "private_gain_per_pair": 0.5799199999999998,
+  "positive_cases": 22,
+  "negative_cases": 3,
+  "euler_two_step_difference": [
+    "0",
+    "-1/4"
+  ]
+}

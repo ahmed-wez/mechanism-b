@@ -1,0 +1,128 @@
+[
+  {
+    "path": "phase-2026-12-23/cycle-117/bounds.py",
+    "sha256": "da28b60de6d57df2895dbac805979811eced2752a2b6f9cf8fc04a68d04e67c5",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-117/ratings.py",
+    "sha256": "c3c43fd13489f5f2626171361ae42b7907147579c92e74fe21135d0c28de6d3d",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-117/transfer.py",
+    "sha256": "29baa31b995a02b6d87f8b26c2a4bcbcd74dc195153b0836f8f7b5ee049ce183",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-117/verify.py",
+    "sha256": "d04b6dcc770980b5a23cbe43d6fa1cf6ad4c2638aaebc090c441017e46c798f1",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-118/archive.py",
+    "sha256": "14b913e2e40adba573235efcf27c2723935c6c58edd9518c756f550217c28b3d",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-121/commissions.py",
+    "sha256": "ccb9d0f91a091c19fd4023f497aa9f1e29deab64bdee5da43c3c8bbddd5d75af",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-152/inquiry.py",
+    "sha256": "85cfbe35bd57c563cd8ee3ce47fc3b2d7fc1618fd2f96c2813d162f014e258dc",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-154/replay.py",
+    "sha256": "6451918cbfc66ee0894364fb58ebf9cfeb29cbb49c311ffdcf1cd84c24df5d26",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-155/investigate.py",
+    "sha256": "b9eb78ec1f35e85be4e1ca47e70f97ee0cb1ba796fcac53ac7268e5370335469",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-156/revision.py",
+    "sha256": "cbdfd528944de4917b36eaee10ab44f047afac09c36fa967acda5b14204517fc",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-157/histories.py",
+    "sha256": "5f992b401e98d95dd24136cd583ac1db8ae697ebb98ad754f780b1d44cd4bac8",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-159/renewal.py",
+    "sha256": "852db57a0e0be7ea0a5c9b957acf777c676a03fde34d2d11d1c07a0520c296d2",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-159/scientist.py",
+    "sha256": "484b3ffe5f345455c690b06b4496c30d56c8627a648b89d6f74397b866afeb7e",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-160/interventions.py",
+    "sha256": "9531bdf5f97ab85efde4269b8a0f16ba2e132d5ace014a284cdfacfcf8460870",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-161/anchors.py",
+    "sha256": "91b0a3a63107fcdba53fabedba09c678a563d0e5445ceed2e64d4412c99a42ee",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-168/outside.py",
+    "sha256": "ce175d6225d81f93ae86b73882449ae5a5af6a3c21e6b549092d696e139ad7e2",
+    "original_flag": "specialist content review required",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-204/identification.py",
+    "sha256": "46e36b39648ada9de42106c0b5e4432c973826e8d08c300cf8cc2f58e3f8a7d7",
+    "original_flag": "specialist content review required",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-451/audit.py",
+    "sha256": "a5aa645d66bb49a8d4f82315280d243e67084d2f81ecf47a242064b9079cf72a",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-451/migration.py",
+    "sha256": "435da9e9b8fe9e019e95a0306711e4df11e693f76ecc9de9bdfecf987fbcb976",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-452/role.py",
+    "sha256": "64d393a47225c4fd32b1b0203f08fd97aa33203fe2a3fe309438b61b6cd5e20e",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  },
+  {
+    "path": "phase-2026-12-23/cycle-454/study.py",
+    "sha256": "71f0efd6cd4f4fe4909760a81a201651369adb8bb85c5c4811d9e5cd3d6a2563",
+    "original_flag": "local path or infrastructure reference",
+    "resolution": "Manual review: generic temporary data path or unrelated numerical term. No secret, private infrastructure or cryptanalytic objective. External data are excluded."
+  }
+]
