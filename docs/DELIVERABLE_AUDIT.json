@@ -11,12 +11,21 @@
     "rendered_review": "completed"
   },
   "C_repository": {
-    "status": "upload in progress",
+    "status": "published and anonymously verified",
     "python_legacy": 1486,
     "R_legacy": 1,
     "public_url": "https://github.com/ahmed-wez/mechanism-b",
     "external_blocker": null,
-    "limitations": "Legacy execution unverified; external observations and checkpoints excluded; no blanket license assigned"
+    "limitations": "Legacy execution unverified; external observations and checkpoints excluded; no blanket license assigned",
+    "verification": {
+      "url": "https://github.com/ahmed-wez/mechanism-b",
+      "visibility": "public",
+      "anonymous_access": true,
+      "file_count": 1592,
+      "all_blob_hashes_match": true,
+      "report_bytes_match": true,
+      "verified_commit": "09b047c5eddae986e96ba2b0b0fa750d20fecfea"
+    }
   },
   "D_evidence": {
     "status": "prepared",
